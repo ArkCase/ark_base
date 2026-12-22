@@ -159,7 +159,6 @@ RUN --mount=type=bind,target=/src \
         tar \
         unzip \
         uuid-runtime \
-        wget \
         xmlstarlet \
         xz-utils \
         zip \
